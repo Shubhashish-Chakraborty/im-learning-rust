@@ -1,3 +1,3 @@
 fn main() {
-    println!("Hello world!, Started learning rust, Happy NEW YEAR!!");
+    println!("Hlloo there from zed!!, Restarting Learning Rust!")
 }
