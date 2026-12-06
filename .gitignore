@@ -1,0 +1,11 @@
+# Cargo build artifacts (matches target/ at any depth, e.g. projects/*/target/)
+target/
+
+# Standalone rustc compiled binary in hello_world
+/projects/hello_world/main
+
+# Rustfmt backup files
+**/*.rs.bk
+
+# macOS Finder metadata
+.DS_Store
